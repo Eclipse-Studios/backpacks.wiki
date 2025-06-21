@@ -1,5 +1,5 @@
 Here are all the settings the datapack currently has:
-- Blacklisted Items (defaults to true): Makes so a list of items can't enter backpacks, the list is composed of `Backpacks`, `Bundles` and `non-empty Shulker Boxes` by default. 
+- Blacklisted Items (defaults to true): Makes so a list of items can't enter Backpacks, the list is composed of `Backpacks`, `Bundles` and `non-empty Shulker Boxes` by default. 
 
 <details>
   <summary>
@@ -21,4 +21,7 @@ execute unless predicate backpacks:settings/blacklisted_items/list unless items 
   </p>
 </details>
     
-All these settings can be found when doing `/function backpacks:cmd/settings/list` in-game.
+All these settings can be found when running the following command in-game (needs op to run):
+```mcfunction
+/function backpacks:cmd/settings/list
+```
