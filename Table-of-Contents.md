@@ -8,5 +8,5 @@ This wiki covers the following points about the **Backpacks!** datapack/mod, che
 - [🌐 Supported Languages](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%8C%90-Supported-Languages)
 - [🙋 Authors](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%99%8B-Authors)
 - [❤️ Credits](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9D%A4%EF%B8%8F-Credits)
-- 🗑️ Uninstall Guide
+- [🗑️ Uninstall Guide](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%97%91%EF%B8%8F-Uninstall-Guide)
 - 🐛 Bug Report & 💡 Suggestions
