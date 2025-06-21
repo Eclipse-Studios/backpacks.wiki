@@ -14,4 +14,4 @@ You can have different styles applied to your backpack using the Smithing Table 
 
 ![https://i.imgur.com/zuRjvLx.png](https://i.imgur.com/zuRjvLx.png)
 
-(New styles will be available in the future!)
+New styles will be available in the future!
