@@ -1,6 +1,6 @@
 This wiki covers the following points about the **Backpacks!** datapack/mod, check them out if needed:
 
-- Features
+- [Features](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9C%A8-Features)
 - FAQ
 - Recipes
 - Settings
