@@ -16,7 +16,7 @@ A: Yes you can, but only if you say who the original creator is ([Eclipse Studio
 
 #### Q: Are you guys going to make more datapacks?
 
-A: Yes we will, this was ment to be a side project of a more bigger and complex one that the team is doing. For more updates on our future datapacks join [our discord server](https://discord.gg/X2NTE7hkq8)!.
+A: Yes we will, this was ment to be a side project of a more bigger and complex one that the team is doing. For more updates on our future datapacks join [our discord server](https://discord.gg/X2NTE7hkq8)!
 
 #### Q: Is this datapack compatible with other datapacks?
 
