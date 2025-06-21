@@ -3,7 +3,7 @@ This wiki covers the following points about the **Backpacks!** datapack/mod, che
 - [✨ Features](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9C%A8-Features)
 - [❓ FAQ](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9D%93-FAQ)
 - [📗 Recipes](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%93%97-Recipes)
-- ⚙️ Settings
+- [⚙️ Settings](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9A%99%EF%B8%8F-Settings)
 - 🖥️ Commands
 - 🌐 Supported Languages
 - 🙋 Authors
