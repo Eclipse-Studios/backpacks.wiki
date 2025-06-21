@@ -4,7 +4,7 @@ This wiki covers the following points about the **Backpacks!** datapack/mod, che
 - [❓ FAQ](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9D%93-FAQ)
 - [📗 Recipes](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%93%97-Recipes)
 - [⚙️ Settings](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9A%99%EF%B8%8F-Settings)
-- 🖥️ Commands
+- [🖥️ Commands](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%96%A5%EF%B8%8F-Commands)
 - 🌐 Supported Languages
 - 🙋 Authors
 - ❤️ Credits
