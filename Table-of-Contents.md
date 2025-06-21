@@ -1,12 +1,12 @@
 This wiki covers the following points about the **Backpacks!** datapack/mod, check them out if needed:
 
 - [✨ Features](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9C%A8-Features)
-- FAQ
-- Recipes
-- Settings
-- Commands
-- Supported Languages
-- Authors
-- Credits
-- Uninstall Guide
-- Bug Reporting & Suggestions
+- ❓ FAQ
+- 📗 Recipes
+- ⚙️ Settings
+- 🖥️ Commands
+- 🌐 Supported Languages
+- 🙋 Authors
+- ❤️ Credits
+- 🗑️ Uninstall Guide
+- 🐛 Bug Report & 💡 Suggestions
