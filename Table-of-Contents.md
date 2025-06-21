@@ -7,6 +7,6 @@ This wiki covers the following points about the **Backpacks!** datapack/mod, che
 - [🖥️ Commands](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%96%A5%EF%B8%8F-Commands)
 - [🌐 Supported Languages](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%8C%90-Supported-Languages)
 - [🙋 Authors](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%99%8B-Authors)
-- ❤️ Credits
+- [❤️ Credits](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9D%A4%EF%B8%8F-Credits)
 - 🗑️ Uninstall Guide
 - 🐛 Bug Report & 💡 Suggestions
