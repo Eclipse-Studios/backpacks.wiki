@@ -3,7 +3,7 @@ Sadly, there are some things that are compatible with this project, we always tr
 - [Essential Mod](https://modrinth.com/mod/essential).
 - [Paper](https://papermc.io/).
 - Using the Backpacks while on [Creative Mode](https://minecraft.wiki/w/Creative).
-- *Any resourcepack that modifies the vanilla [minecart](https://minecraft.wiki/w/Minecart) texture.
+- *Any resourcepack that modifies the vanilla [minecart](https://minecraft.wiki/w/Minecart) texture (*: Has a solution!).
 
 <hr/>
 
