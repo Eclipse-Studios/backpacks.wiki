@@ -1,8 +1,6 @@
-# Main Navigation
-
 <details>
   <summary>
-    🔎 Table of Contents
+    [🔎 Table of Contents](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%94%8E-Table-of-Contents)
   </summary>
   <p>
 
