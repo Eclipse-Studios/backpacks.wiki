@@ -1,13 +1,9 @@
 # Main Navigation
 
-* [[Home]]
-* [[Page1]]
-
 <details>
-<summary>Dropdown Menu Title</summary>
-<br>
-* [[SubPageA]]
-* [[SubPageB]]
-</details>
+  <summary>
+    Table of Contents
+  </summary>
+  <p>
 
-* [[Page2]]
+  </p>
