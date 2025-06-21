@@ -1,5 +1,5 @@
-- 🏠 Home
-
+- [🏠 Home
+](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%8F%A0-Home)
 <details>
   <summary>
     🔎 Table of Contents
