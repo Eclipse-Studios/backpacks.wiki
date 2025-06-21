@@ -1,3 +1,5 @@
+- 🏠 Home
+
 <details>
   <summary>
     🔎 Table of Contents
