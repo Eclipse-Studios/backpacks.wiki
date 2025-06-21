@@ -31,3 +31,5 @@ All these settings can be found when running the following command in-game (need
 ```mcfunction
 /function backpacks:cmd/settings/list
 ```
+
+More settings will be available in the future!
