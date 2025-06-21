@@ -2,7 +2,7 @@
 
 <details>
   <summary>
-    Table of Contents
+    🔎 Table of Contents
   </summary>
   <p>
 
