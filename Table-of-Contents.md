@@ -1,7 +1,7 @@
 This wiki covers the following points about the **Backpacks!** datapack/mod, check them out if needed:
 
 
-### [⚠️ Compatibility](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9A%A0%EF%B8%8F-Compatibility)
+#### [⚠️ Compatibility](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9A%A0%EF%B8%8F-Compatibility)
 A list of known things that are not compatible with this project sadly.
 
 #### [✨ Features](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9C%A8-Features)
