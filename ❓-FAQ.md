@@ -6,6 +6,14 @@ A: Item flickering is caused by a library that we are using, [Sentinel](https://
 
 A: Remember to also download the resourcepack to make it appear that it is not broken, go to "[Versions](https://modrinth.com/datapack/vanilla-backpacks/versions)" > Click on the version you are using > Download the resourcepack.
 
+#### Q: I don't seem to find the backpacks in the creative inventory!
+
+A: Sadly, Mojang hasn't added support for datapacks to add items to the creative inventory yet, so to give the items to yourself you can use the custom commands to do so [here](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%96%A5%EF%B8%8F-Commands).
+
+#### Q: I don't seem to find the backpacks in JEI/REI...!
+
+A: Sadly, similar to the creative inventory problem, those type of mods don't add support for datapacks to add new items to their menus, so that's why this wiki exist, to try to cover every possible piece of information you may need about this project that isn't available in-game and more!
+
 #### Q: Does this datapack work on older/newer versions?
 
 A: This datapack doesn't work on older versions than 1.20.5, this is because all of the new commands aviable in those versions as well as the new item components format that was implemented in that update. Sadly this datapack won't be backported to older versions.
@@ -20,4 +28,4 @@ A: Yes we will, this was ment to be a side project of a more bigger and complex 
 
 #### Q: Is this datapack compatible with other datapacks?
 
-A: Yes it is. This datapack follows the [Smithed](https://wiki.smithed.dev/conventions/) conventions to ensure datapack compatibility.
+A: Yes, this datapack follows the [Smithed](https://wiki.smithed.dev/conventions/) conventions to ensure datapack compatibility.
