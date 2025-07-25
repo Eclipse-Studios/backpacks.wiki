@@ -1,6 +1,6 @@
 This project adds 7 new advancements to the game!
 
-<img width="1290" height="870" alt="Screenshot 2025-07-25 at 13 41 36" src="https://github.com/user-attachments/assets/187820e8-438f-4a2b-9524-132b094973dc" />
+<img width="645" height="435" alt="Screenshot 2025-07-25 at 13 41 36" src="https://github.com/user-attachments/assets/187820e8-438f-4a2b-9524-132b094973dc" />
 
 Here they are:
 
