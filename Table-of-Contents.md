@@ -13,6 +13,9 @@ Some frequently asked questions you may need!
 #### [📗 Recipes](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%93%97-Recipes)
 All of the recipes available in the datapack/mod!
 
+#### [🏆 Advancements](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%8F%86-Advancements)
+All of the advancements that the project adds and how to get them!
+
 #### [⚙️ Settings](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9A%99%EF%B8%8F-Settings)
 A full list of all of the settings so you can customize your experience! 
 
