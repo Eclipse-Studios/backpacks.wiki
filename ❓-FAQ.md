@@ -4,7 +4,7 @@ A: Item flickering is caused by a library that we are using, [Sentinel](https://
 
 #### Q: Why the items don't have their texture? And why do I have a chest minecart in the head when I'm holding a Backpack?
 
-A: Remember to also download the resourcepack to make it appear that it is not broken, go to "[Versions](https://modrinth.com/datapack/vanilla-backpacks/versions)" > Click on the version you are using > Download the resourcepack.
+A: If you are using the datapack version you also NEED to use the resourcepack, go to "[Versions](https://modrinth.com/datapack/vanilla-backpacks/versions)" > Click on the version you are using > Download the resourcepack. If you are instead using the mod version you don't need to use it, but if you are seeing a minecart in your head while holding a backpack then check [this](https://github.com/Eclipse-Studios/backpacks/wiki/%E2%9A%A0%EF%B8%8F-Compatibility#any-resourcepack-that-modifies-the-vanilla-minecart-texture) to see how to fix it (click on the dropdown menu and go to the last part of it).
 
 #### Q: I don't seem to find the backpacks in the creative inventory!
 
