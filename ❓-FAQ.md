@@ -10,6 +10,14 @@ A: Remember to also download the resourcepack to make it appear that it is not b
 
 A: Sadly, Mojang hasn't added support for datapacks to add items to the creative inventory yet, so to give the items to yourself you can use the custom commands to do so [here](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%96%A5%EF%B8%8F-Commands).
 
+#### Q: I can't equip the backpack in my chest slot!
+
+A: Due to datapack limitations, you can't currently equip the backpack in your chest slot. In reality you can **BUT** the current Mojang implementation of the system makes so that the model that's rendered in the chest slot can only be a proper chestplate model, so it doesn't allow for custom 3D models like backpacks, so until they change this it will have to remain this way.
+
+#### Q: Could you add Trinkets/Accessories support?
+
+A: Similar to the issue below, it is rare for mods add datapack support. These two mods don't directly add support for custom items added by datapacks, but the team is currently studying the possibility to add Accessories support as an optional mod to use in combination as it is the one that has more support for datapacks, more info about this will be added in the future here.
+
 #### Q: I don't seem to find the backpacks in JEI/REI...!
 
 A: Sadly, similar to the creative inventory problem, those type of mods don't add support for datapacks to add new items to their menus, so that's why this wiki exist, to try to cover every possible piece of information you may need about this project that isn't available in-game and more!
