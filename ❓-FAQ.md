@@ -1,6 +1,6 @@
 #### Q: Sometimes the items in the backpack flick!
 
-A: Item flickering is caused by a library that we are using, [Sentinel](https://github.com/DefinitelyHighmore/sentinel), which is currently essential for this datapack to work as it allows as to detect when we close a container, how hard items flickers depends on the person, for me it wasn't very much, but for some beta testers was a lot but it is a visual glitch and it doesn't affect gameplay. 
+A: Item flickering is caused by a library that we are using, [Sentinel](https://github.com/DefinitelyHighmore/sentinel), which is currently essential for this datapack to work as it allows us to detect when we close a container. How hard items flicker can vary, for me it wasn't very much, but for some beta testers was a lot, but it is a visual glitch and it doesn't affect gameplay. 
 
 #### Q: Why the items don't have their texture? And why do I have a chest minecart in the head when I'm holding a Backpack?
 
