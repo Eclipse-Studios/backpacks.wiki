@@ -12,4 +12,4 @@ You can contribute to this project by translating it to other languages! Just ma
 Contributors will get the following perks:
 - Special mention in the project's wiki and description.
 - Special `Contributor` role on the discord server.
-- You will appear as a contributor in the GitHub repo.
+- You will appear as a contributor in the [GitHub repository](https://github.com/Eclipse-Studios/backpacks).
