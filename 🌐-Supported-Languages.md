@@ -8,6 +8,7 @@ This are all the languages supported right now:
 - European Portuguese (pt_pt): By [AlexandreC2000](https://github.com/AlexandreC2000).
 
 You can contribute to this project by translating it to other languages! Just make a fork of the [GitHub repository](https://github.com/Eclipse-Studios/backpacks), add your language and open a pull request!
+
 Contributors will get the following perks:
 - Special mention in the project's wiki and description.
 - Special `Contributor` role on the discord server.
