@@ -4,7 +4,7 @@ Sadly, there are some things that are compatible with this project, we always tr
 - [Paper](https://papermc.io/).
 - Using the Backpacks while on [Creative Mode](https://minecraft.wiki/w/Creative).
 - *Any resourcepack that modifies the vanilla [minecart](https://minecraft.wiki/w/Minecart) texture (has a solution!).
-- *Big* mods (currently known: [Cobblemon](https://modrinth.com/mod/cobblemon))
+- *"Big"* mods (currently known: [Cobblemon](https://modrinth.com/mod/cobblemon))
 
 <hr/>
 
@@ -34,7 +34,7 @@ In order to do custom GUIs the project uses chest minecarts in order to use them
 - (A bit harder) If you WANT to use the minecart texture of the other resourcepack:
 Your will need to edit the other resourcepack for this. Go to to the following directory over `<the_other_resourcepack>/assets/minecraft/textures/entity` and copy the `minecart.png` file. Then, go the following directory (creating new folders if they aren't already) over `<the_other_resourcepack>/assets/invminecarts/textures/entity` and paste in here the `minecart.png` that you copied earlier. Then, go again into `<the_other_resourcepack>/assets/minecraft/textures/entity` and edit the `minecart.png` photo that you copied earlier and paint the photo so you erase everything so the photo is transparent. Finally, save everything and in-game reload your resourcepacks and everything should work fine!
 
-## *Big* mods (currently known: [Cobblemon](https://modrinth.com/mod/cobblemon))
+## *"Big"* mods (currently known: [Cobblemon](https://modrinth.com/mod/cobblemon))
 Quick reminder, this project is not a mod, it is a datapack that has been packaged as a mod with the resourcepack too for more convenience when installing it, this will be important for what I will say next. Mojang has still yet to add a proper way to create custom GUIs (Graphical User Interface, so menus), so datapackers rely on weird workarounds in order to create them, some of the more common ones are via barrels and chests, but because for this datapack you need to be able to open de menu anywhere we use chest minecarts instead. All of the menu's logic needs to be implemented manually (so interactions when clicking on certain items, like the "go back/next page"'s button, locked slots, saving the menu's contents... you get the idea), and there are things that Minecraft doesn't lets us detect, like detecting when a player closes a menu, which you can guess that that's a huge problem as it is very important to detect that (for example to use it as a trigger to save the menu's contents), that's when workarounds are used (such as [Sentinel](https://github.com/DefinitelyHighmore/sentinel), the core library used by this datapack), which most of them rely on weird behaviors that may or may not be intended by Mojang. As you may guess by now, these behaviors that the datapack relies on are very fragile, so when using *big* mods, such as, but not limited to, Cobblemon, there is a very high chance that it changes, unintentionally, a weird vanilla behavior that will affect this aformentioned workarounds, breaking the datapack in some scenarios. Sadly, there is nothing that can be done to avoid this as datapacks are forced to use this workarounds, so until Mojang decides to implement a way to add custom GUIs using datapacks this will have to remain this way for the time being. If you have lost any items because of a bug, I'm very sorry.
 
 </details>
