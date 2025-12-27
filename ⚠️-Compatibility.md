@@ -4,7 +4,7 @@ Sadly, there are some things that are compatible with this project, we always tr
 - [Paper](https://papermc.io/).
 - Using the Backpacks while on [Creative Mode](https://minecraft.wiki/w/Creative).
 - *Any resourcepack that modifies the vanilla [minecart](https://minecraft.wiki/w/Minecart) texture (has a solution!).
-- *"Big"* mods (currently known: [Cobblemon](https://modrinth.com/mod/cobblemon))
+- *"Big"* mods (currently known: [Cobblemon](https://modrinth.com/mod/cobblemon)).
 
 <hr/>
 
