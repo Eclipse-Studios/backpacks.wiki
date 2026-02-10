@@ -1,5 +1,7 @@
 The wiki covers most of your possible questions/problems that you may have, but it is understandable that searching for where is the answer to your doubt can be hard, so here's a list with the most things you may need:
 
+<hr/>
+
 #### What are the recipes for the backpacks? Or how do you upgrade them?
 
 See [📗 Recipes](https://github.com/Eclipse-Studios/backpacks/wiki/%F0%9F%93%97-Recipes) for a list with all of the recipes.
