@@ -6,6 +6,8 @@ Sadly, there are some things that are compatible with this project, we always tr
 - *Any resourcepack that modifies the vanilla [minecart](https://minecraft.wiki/w/Minecart) texture (has a solution!).
 - *"Big"* mods (currently known: [Cobblemon](https://modrinth.com/mod/cobblemon)).
 
+If you are experiencing a bug and you are think that it isn't being caused by an incompatibility, then feel free to open a bug report over `#bugs` in our [discord server](https://discord.gg/4pYjW9btNc).
+
 <hr/>
 
 <details>
